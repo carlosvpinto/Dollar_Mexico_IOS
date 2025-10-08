@@ -1,0 +1,446 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DB37C78C2E5D5D6800F24D8C /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEDB28C2E5D5A49004B77AD /* MainViewModel.swift */; };
+		DB37C78D2E5D5D7800F24D8C /* Monitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEDB28B2E5D59FC004B77AD /* Monitor.swift */; };
+		DB37C78F2E5D615C00F24D8C /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB37C78E2E5D610B00F24D8C /* NetworkService.swift */; };
+		DB37C7912E5D732700F24D8C /* BancoDeMexicoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB37C7902E5D732200F24D8C /* BancoDeMexicoCardView.swift */; };
+		DB41DBF02E5E626100638838 /* CalculatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB41DBEF2E5E625E00638838 /* CalculatorViewModel.swift */; };
+		DB42BC902E5FFB030098ACD3 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB42BC8F2E5FFAE10098ACD3 /* LoadingView.swift */; };
+		DBA9BC5B2E50F99000368624 /* MonitorRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA9BC5A2E50F99000368624 /* MonitorRowView.swift */; };
+		DBA9BC5D2E50FA7000368624 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA9BC5C2E50FA7000368624 /* MainView.swift */; };
+		DBB716092E7750D500D8DB09 /* CalculatorViewModelV2.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB716082E7750D000D8DB09 /* CalculatorViewModelV2.swift */; };
+		DBB7160B2E775E5400D8DB09 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB7160A2E775E5000D8DB09 /* HapticManager.swift */; };
+		DBB7160D2E775EA600D8DB09 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB7160C2E775EA200D8DB09 /* NetworkMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DB37C78E2E5D610B00F24D8C /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		DB37C7902E5D732200F24D8C /* BancoDeMexicoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BancoDeMexicoCardView.swift; sourceTree = "<group>"; };
+		DB41DBEF2E5E625E00638838 /* CalculatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorViewModel.swift; sourceTree = "<group>"; };
+		DB42BC8F2E5FFAE10098ACD3 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		DBA9BC452E50F7DF00368624 /* DollarMexico.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DollarMexico.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBA9BC5A2E50F99000368624 /* MonitorRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorRowView.swift; sourceTree = "<group>"; };
+		DBA9BC5C2E50FA7000368624 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		DBB716082E7750D000D8DB09 /* CalculatorViewModelV2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorViewModelV2.swift; sourceTree = "<group>"; };
+		DBB7160A2E775E5000D8DB09 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		DBB7160C2E775EA200D8DB09 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		DBEDB28B2E5D59FC004B77AD /* Monitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitor.swift; sourceTree = "<group>"; };
+		DBEDB28C2E5D5A49004B77AD /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DB41DBF32E5E62F600638838 /* Calculator */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Calculator;
+			sourceTree = "<group>";
+		};
+		DBA9BC472E50F7DF00368624 /* DollarMexico */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DollarMexico;
+			sourceTree = "<group>";
+		};
+		DBB716162E7767F000D8DB09 /* AppTab */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppTab;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DBA9BC422E50F7DF00368624 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DBA9BC3C2E50F7DF00368624 = {
+			isa = PBXGroup;
+			children = (
+				DBA9BC572E50F86D00368624 /* Application */,
+				DBA9BC562E50F83500368624 /* Services */,
+				DBA9BC552E50F82600368624 /* ViewModels */,
+				DBA9BC542E50F81600368624 /* Views */,
+				DBA9BC532E50F80200368624 /* Models */,
+				DBA9BC472E50F7DF00368624 /* DollarMexico */,
+				DBA9BC462E50F7DF00368624 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DBA9BC462E50F7DF00368624 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DBA9BC452E50F7DF00368624 /* DollarMexico.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DBA9BC532E50F80200368624 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DBEDB28B2E5D59FC004B77AD /* Monitor.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DBA9BC542E50F81600368624 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DBB716162E7767F000D8DB09 /* AppTab */,
+				DB41DBF32E5E62F600638838 /* Calculator */,
+				DBA9BC592E50F8CA00368624 /* Components */,
+				DBA9BC582E50F8B400368624 /* Main */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DBA9BC552E50F82600368624 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DBB716082E7750D000D8DB09 /* CalculatorViewModelV2.swift */,
+				DB41DBEF2E5E625E00638838 /* CalculatorViewModel.swift */,
+				DBEDB28C2E5D5A49004B77AD /* MainViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DBA9BC562E50F83500368624 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DBB7160C2E775EA200D8DB09 /* NetworkMonitor.swift */,
+				DBB7160A2E775E5000D8DB09 /* HapticManager.swift */,
+				DB42BC8F2E5FFAE10098ACD3 /* LoadingView.swift */,
+				DB37C78E2E5D610B00F24D8C /* NetworkService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DBA9BC572E50F86D00368624 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		DBA9BC582E50F8B400368624 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				DBA9BC5C2E50FA7000368624 /* MainView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		DBA9BC592E50F8CA00368624 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				DB37C7902E5D732200F24D8C /* BancoDeMexicoCardView.swift */,
+				DBA9BC5A2E50F99000368624 /* MonitorRowView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DBA9BC442E50F7DF00368624 /* DollarMexico */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBA9BC502E50F7E100368624 /* Build configuration list for PBXNativeTarget "DollarMexico" */;
+			buildPhases = (
+				DBA9BC412E50F7DF00368624 /* Sources */,
+				DBA9BC422E50F7DF00368624 /* Frameworks */,
+				DBA9BC432E50F7DF00368624 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB41DBF32E5E62F600638838 /* Calculator */,
+				DBA9BC472E50F7DF00368624 /* DollarMexico */,
+				DBB716162E7767F000D8DB09 /* AppTab */,
+			);
+			name = DollarMexico;
+			packageProductDependencies = (
+			);
+			productName = DollarMexico;
+			productReference = DBA9BC452E50F7DF00368624 /* DollarMexico.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DBA9BC3D2E50F7DF00368624 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					DBA9BC442E50F7DF00368624 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = DBA9BC402E50F7DF00368624 /* Build configuration list for PBXProject "DollarMexico" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DBA9BC3C2E50F7DF00368624;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DBA9BC462E50F7DF00368624 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DBA9BC442E50F7DF00368624 /* DollarMexico */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DBA9BC432E50F7DF00368624 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DBA9BC412E50F7DF00368624 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB41DBF02E5E626100638838 /* CalculatorViewModel.swift in Sources */,
+				DB37C78C2E5D5D6800F24D8C /* MainViewModel.swift in Sources */,
+				DBB7160B2E775E5400D8DB09 /* HapticManager.swift in Sources */,
+				DB42BC902E5FFB030098ACD3 /* LoadingView.swift in Sources */,
+				DBA9BC5D2E50FA7000368624 /* MainView.swift in Sources */,
+				DB37C7912E5D732700F24D8C /* BancoDeMexicoCardView.swift in Sources */,
+				DBB7160D2E775EA600D8DB09 /* NetworkMonitor.swift in Sources */,
+				DB37C78D2E5D5D7800F24D8C /* Monitor.swift in Sources */,
+				DBA9BC5B2E50F99000368624 /* MonitorRowView.swift in Sources */,
+				DB37C78F2E5D615C00F24D8C /* NetworkService.swift in Sources */,
+				DBB716092E7750D500D8DB09 /* CalculatorViewModelV2.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DBA9BC4E2E50F7E100368624 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DBA9BC4F2E50F7E100368624 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DBA9BC512E50F7E100368624 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NAY94AP2YJ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Desoftsis.DollarMexico;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DBA9BC522E50F7E100368624 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NAY94AP2YJ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Desoftsis.DollarMexico;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DBA9BC402E50F7DF00368624 /* Build configuration list for PBXProject "DollarMexico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBA9BC4E2E50F7E100368624 /* Debug */,
+				DBA9BC4F2E50F7E100368624 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBA9BC502E50F7E100368624 /* Build configuration list for PBXNativeTarget "DollarMexico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBA9BC512E50F7E100368624 /* Debug */,
+				DBA9BC522E50F7E100368624 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DBA9BC3D2E50F7DF00368624 /* Project object */;
+}
